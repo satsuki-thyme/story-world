@@ -32,6 +32,16 @@
       - 空間
       - 客体（1～any）
 
+
+
+
+
+
+
+
+
+
+
 - name: blank
   word: blank
   ability bestower:
@@ -53,6 +63,25 @@
   op:
     - blank
 
+- name: xの精霊魔法
+  word: 〈xよ〉
+  ability bestower:
+    - x精霊
+  attributes:
+    - 四元素のどれか
+  range type: none
+  effect: |
+    xの精霊魔法の発動準備が整う。
+  usage: |
+    魔法行使の意識を持って鍵言を発音する。
+  staging: |
+    体の周囲に能力付与精霊が属する元素に従った色の魔力光が漂う。
+    火は赤、風は緑、水は青、地は黄。
+  description: |
+    スクリプトの実行環境が整うイメージ。
+  op:
+    - 0
+
 - name: ゲルムドレイヒ
   word: ゲルムドレイヒ
   ability bestower:
@@ -72,8 +101,8 @@
   op:
     - 
 
-- name: blank
-  word: ディオロアーヴ゠ツェスク――ロンデファイス゠ネスク――アストフェント゠セスク――エルザ・エルゼ・エライズ
+- name: 聖神の軌跡
+  word: 〈ディオロアトーヴ゠ツェルテスク――ロンデオファイズ゠ネウデスク――アストラフェント゠セグレスク――彼方より来たりて神の軌跡を刻め！――エルザ・エルゼ・エライズ〉！
   ability bestower:
     - 聖神
   attributes:
